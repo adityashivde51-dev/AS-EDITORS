@@ -35,6 +35,8 @@ jobs:
 
           PROJECT_DIR=$(dirname "$SETTINGS")
           echo "PROJECT_DIR=$PROJECT_DIR" >> $GITHUB_ENV
+          
+          sed -i 's/applicationId = "com.aditya.editor"/applicationId = "com.aditya.aseditors"/' "$PROJECT_DIR/app/build.gradle.kts"
 
           echo "Project directory: $PROJECT_DIR"
           ls -la "$PROJECT_DIR"
